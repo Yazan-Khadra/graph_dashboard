@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Support</title>
+  <!-- Normalize CSS -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/technicalSupport.css">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Support Options</h2>
+    <ul>
+      <li>Common Issues</li>
+      <li>Submit a Ticket</li>
+      <li>FAQs</li>
+      <li>Contact Information</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Navbar -->
+    <header class="navbar">
+      <h1>Technical Support</h1>
+    </header>
+
+    <!-- Support Options -->
+    <section class="support-options">
+      <h2>Available Support Options</h2>
+      <p>
+        <span>📞 +963 983646774</span>
+        <span>📧 SocialMediaGraph@support.com</span>
+        <span>💬 Live Chat</span>
+      </p>
+    </section>
+
+    <!-- Common Issues -->
+    <section class="common-issues">
+      <h2>Common Issues</h2>
+      <p><strong>Issue 1:</strong> Unable to login. <strong>Solution:</strong> Reset your password.</p>
+      <p><strong>Issue 2:</strong> Error in report generation. <strong>Solution:</strong> Check your data inputs.</p>
+      <p><strong>Issue 3:</strong> Page not loading. <strong>Solution:</strong> Clear your browser cache.</p>
+    </section>
+
+    <!-- Submit Ticket -->
+    <section class="ticket">
+      <h2>Submit a Support Ticket</h2>
+      <form id="ticketForm">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+          <span class="error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+          <span class="error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <select required>
+            <option value="">Issue Category</option>
+            <option value="login_problem">Login Problem</option>
+            <option value="report_issue">Report Issue</option>
+            <option value="page_error">Page Error</option>
+          </select>
+          <span class="error" id="issueError"></span>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Describe your issue" required></textarea>
+          <span class="error" id="descriptionError"></span>
+        </div>
+        <button type="submit" id="submitBtn">Submit</button>
+      </form>
+      <div id="successMessage" class="success-message" style="display:none;">
+        ✅ Your ticket has been submitted successfully!
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Question 1:</strong> How to reset my password? <strong>Answer:</strong> Click on the 'Forgot Password' link.</p>
+      <p><strong>Question 2:</strong> How to contact support? <strong>Answer:</strong> Use the contact options listed above.</p>
+      <p><strong>Question 3:</strong> How to report a bug? <strong>Answer:</strong> Submit a ticket using the form provided.</p>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info">
+      <h2>Contact Information for Urgent Issues</h2>
+      <p><strong>Phone:</strong> +963 9836467749</p>
+      <p><strong>Email:</strong> SocialMediaGraph@support.com</p>
+    </section>
+  </main>
+
+  <!-- Chat Box -->
+  <div class="chat-box">
+    <p>How can I help you?</p>
+  </div>
+
+  <!-- JS -->
+  <script src="api/apply_issue.js"></script>
+</body>
+</html>

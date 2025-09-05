@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SocialAdminDashboard</title>
+  <link rel="stylesheet" href="css/identity.css">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="main">
+    <div class="navbar">
+        <div class="logo">
+    <img src="logo/app_logo.svg" alt="Logo">
+  </div>
+      <a class="hoverable" href="home.html">Dashboard</a>
+      
+      <a class="active" href="identity.html">Identity Verification</a>
+      <a class="hoverable" href="admin-techsupport.html">Technical Support</a>
+      <a class="hoverable" href="semester.html">Semesters</a>
+    </div>
+
+    <div class="content">
+      <div class="container">
+        <h3>Pending Identity Verification Requests</h3>
+        <div class="cards" id="identityCards">
+          <!-- هنا رح نضيف الكروت ديناميكياً من API -->
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2025 SocialAdminDashboard. All rights reserved.
+    </div>
+  </div>
+
+
+</body>
+<!-- api -->
+ <script src="api/identity.js"></script>
+</html>

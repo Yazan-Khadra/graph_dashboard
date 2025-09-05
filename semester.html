@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="css/semester.css">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <title>Semesters Dashboard</title>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2> Semesters</h2>
+    <ul>
+     <li class="hoverable"><a href="home.html">Dashboard</a></li>
+                                
+                                <li ><a class="hoverable" href="identity.html">Identity Verification</a></li>
+                                <li ><a  class="hoverable" href="/admin-techsupport.html">Technical Support</a></li>
+                                <li><a  class="active" href="/semesters">Semesters</a></li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <!-- Topbar -->
+    <div class="topbar">
+      <h1>Semesters</h1>
+      
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <div class="card">
+        <h3>Current Semester</h3>
+        <p id="semesterName">semester</p>
+        <p id="semesterStart">Start Date: January 10, 2024</p>
+        <p id="semesterEnd">End Date: May 20, 2024</p>
+        <p id = "semesterExams">status: April 15 - April 25, 2024</p>
+      </div>
+      <div class="card">
+        <h3>Upcoming Events</h3>
+        <p>January 15, 2024: Add/Drop Deadline</p>
+        <p>March 10, 2024: Midterm Grades Due</p>
+        <p>May 1, 2024: Final Project Submission</p>
+      </div>
+      <div class="admin-card">
+        <h3>Admin Actions</h3>
+        <div class="admin-actions">
+          <button id="editSemesterBtn">Edit Semester Details</button>
+          
+        </div>
+      </div>
+     
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Edit Semester</h2>
+        <span class="close" id="closeModal">&times;</span>
+      </div>
+
+      
+      <form id="editSemesterForm">
+        <div class="form-group">
+          <label for="semester">Semester</label>
+          <select id="semester" name="name" required>
+            <option value="first">First Semester</option>
+            <option value="second">Second Semester</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="start_date">Start Date</label>
+          <input type="date" id="start_date" name="start_date" required>
+        </div>
+        <div class="form-group">
+          <label for="end_date">End Date</label>
+          <input type="date" id="end_date" name="end_date" required>
+        </div>
+        <div class="form-group">
+          <label for="status">Status</label>
+          <select id="status" name="status" required>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+          </select>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" id="closeBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+ <script src="api/semester.js"></script>
+</body>
+</html>

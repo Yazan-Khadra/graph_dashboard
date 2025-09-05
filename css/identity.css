@@ -1,0 +1,148 @@
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+}
+:root {
+    --main-color: #007571;
+    --secondry-color:#2B61B2;
+    --light-color : #F2F5F7;
+    /* fonts */
+    --main-font : "Cairo";
+    --secondry-font :"Inter";
+}
+body {
+    
+}
+.main-page {
+    position: relative;
+    
+}
+.container {
+       display: block;
+    position: relative;
+   
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+    /* Main content */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100vh;
+
+    }
+
+    /* Navbar */
+    .navbar {
+      background: var(--main-color);
+  color: #fff;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+ }
+.navbar .logo img {
+  height: 45px;
+  width: auto;
+  display: block;
+}
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      font-family: var(--main-font);
+      transition: 0.3s ease;
+
+    }
+    .hoverable:hover {
+        text-shadow: 0 0 8px #fff, 0 0 15px rgba(255,255,255,0.8);
+
+    }
+    .navbar .active {
+        text-shadow: 0 0 8px #fff, 0 0 15px rgba(255,255,255,0.8);
+    }
+
+    /* Content */
+    .content {
+      padding: 20px;
+    }
+
+    .content h3 {
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #bfbfbf;
+      border-radius: 15px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background-color: var(--main-color);
+      border: 5px solid var(--secondry-color);
+    }
+    .card b {
+        color: #FFF;
+        font-family: var(--secondry-font);
+    }
+     .card p {
+        color: #FFF;
+        font-family: var(--main-font);
+        font-size: 16px;
+    }
+
+    .card img {
+      width: 200px;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .buttons button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+      background-color: var(--secondry-color);
+      font-family: var(--secondry-font);
+      
+    }
+    
+
+    .buttons button:hover {
+      background: var(--main-color);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 10px;
+      background: #fff;
+      color: #555;
+      margin-top: auto;
+
+    }

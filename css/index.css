@@ -1,0 +1,215 @@
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+}
+:root {
+    --main-color: #007571;
+    --secondry-color:#2B61B2;
+    --light-color : #F2F5F7;
+    /* fonts */
+    --main-font : "Cairo"
+}
+body {
+    
+}
+.main-page {
+    position: relative;
+    
+}
+.container {
+       display: block;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.content-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+    height: 100%;
+   
+}
+.description-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    
+    
+}
+.description-container .header {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding-left: 30px;
+
+}
+.description-container .header img {
+    width: 155px;
+    height: 140px;
+    padding: 15px;
+    
+
+}
+.side-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 85%;
+    height: 100%;
+    background-color: var(--main-color);
+    border-radius: 18px;
+}
+.side-container .head-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   padding: 20px;
+    font-family: var(--main-font);
+}
+.side-container .head-text h1 {
+    font-size: 23px;
+    white-space: nowrap;
+    color: white;
+    margin: 0;
+    padding: 8px;
+    
+    
+}
+.side-container .head-text h2 {
+    font-size: 18px;
+    white-space: nowrap;
+    color: white;
+    margin: 0;
+    padding: 8px;
+
+}
+.side-container .footer {
+    color: #FFF;
+    padding: 15px;
+    color: #C6C6C6;
+    margin-bottom: 20px;
+}
+/* login side */
+.login-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: space-between;
+    
+}
+.login-side .login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90%;
+}
+.login-side .login-container .header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    padding:25px;
+    height: 100px;
+}
+.login-side .login-container .header h3 {
+    font-size: 25px;
+    font-family: var(--main-font);
+    color: #000;
+}
+.form-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex: 1;
+}
+.form-container .head-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap:10px;
+    width: 100%;
+}
+.form-container .head-text h2 {
+    font-family: var(--main-font);
+    padding: 5px;
+    
+}
+.form-container .head-text h3 {
+    font-family: var(--main-font);
+    padding-left: 5px;
+    color: #C6C6C6;
+}
+.form-data {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 5px;
+}
+.form-data form {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      width: 100%;
+      height: 100%;
+      position: relative;
+}
+.form-data form input {
+     width: 400px;
+  padding: 15px 20px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 30px;      /* pill shape */
+  background-color: #f5f5f5;
+  font-size: 16px;
+  color: #333;              /* text color */
+  outline: none;            /* remove default outline */
+  box-sizing: border-box;
+}
+input::placeholder {
+  color: #888;           /* lighter placeholder */
+  font-size: 15px;
+  font-family: var(--main-font);
+}
+label {
+    color: red;
+    padding: 5px;
+    font-family: var(--main-font);
+    font-size: 16px;
+    display: none;
+}
+form button {
+    width: 100%;
+  padding: 15px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--main-color);   /* black */
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: var(--main-font);
+}
+button:hover {
+  background-color: var(--secondry-color);   /* lighter black on hover */
+}
+

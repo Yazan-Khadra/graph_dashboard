@@ -1,0 +1,338 @@
+/* ===================
+   RESET & VARIABLES
+   =================== */
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --main-color: #007571;
+  --secondry-color: #2B61B2;
+  --light-color: #F2F5F7;
+
+  /* Fonts */
+  --main-font: "Cairo";
+  --secondry-font: "Inter";
+}
+
+/* ===================
+   BASE STYLES
+   =================== */
+body {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+  color: #000;
+  font-family: var(--secondry-font), sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--main-font), sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ===================
+   SIDEBAR
+   =================== */
+.sidebar {
+  width: 220px;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 12px 0;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: var(--secondry-font), sans-serif;
+  font-weight: 500;
+}
+
+.sidebar ul li:hover {
+  color: var(--main-color);
+}
+
+/* ===================
+   MAIN CONTENT
+   =================== */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center; /* Center title */
+  align-items: center;
+  background: var(--main-color);
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.navbar h1 {
+  font-family: var(--main-font), sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ===================
+   SECTIONS
+   =================== */
+section {
+  margin: 25px 0;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+section p {
+  font-family: var(--secondry-font), sans-serif;
+  font-weight: 400;
+}
+
+/* Support Options */
+.support-options {
+  background: var(--light-color);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.support-options h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.support-options p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  font-size: 15px;
+  font-family: var(--secondry-font), sans-serif;
+}
+
+.support-options p span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ===================
+   FORM
+   =================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.error {
+  color: #ff4d4f;
+  font-size: 13px;
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+}
+
+.success-message {
+  display: block;
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+input, select, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  font-family: var(--secondry-font), sans-serif;
+  font-size: 14px;
+}
+
+button {
+  padding: 12px;
+  background: var(--main-color);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: var(--main-font), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  position: relative;
+}
+
+button:hover {
+  background: var(--secondry-color);
+}
+
+button.loading {
+  pointer-events: none;
+}
+
+button.loading::after {
+  content: '';
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 2px solid #fff;
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: translateY(-50%) rotate(0deg); }
+  100% { transform: translateY(-50%) rotate(360deg); }
+}
+
+/* ===================
+   CHAT BOX
+   =================== */
+.chat-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--main-color);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-family: var(--secondry-font), sans-serif;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.chat-box:hover {
+  background-color: var(--secondry-color);
+}
+
+/* ===================
+   RESPONSIVE DESIGN
+   =================== */
+
+/* Tablets (<= 992px) */
+@media (max-width: 992px) {
+  body { flex-direction: column; }
+  .sidebar { width: 100%; text-align: center; }
+  .sidebar ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+  .sidebar ul li { margin: 8px; }
+  .main-content { padding: 15px; }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; text-align: center; gap: 10px; }
+  .support-options p { font-size: 14px; line-height: 1.4; }
+  form input, form select, form textarea, form button { font-size: 14px; padding: 12px; }
+}
+
+/* Small phones (<= 480px) */
+@media (max-width: 480px) {
+  /* Sidebar يتحول إلى قائمة علوية بسيطة */
+  .sidebar {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    background: var(--main-color);
+    color: #fff;
+  }
+
+  .sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .sidebar ul li {
+    margin: 0;
+    color: #fff;
+  }
+
+  .sidebar ul li:hover {
+    color: var(--light-color);
+  }
+
+  /* Main content padding أقل لتناسب الشاشة */
+  .main-content {
+    padding: 10px;
+  }
+
+  /* Navbar أصغر وحجم الخط مناسب */
+  .navbar h1 {
+    font-size: 18px;
+  }
+
+  /* نماذج التذاكر أوسع وأسهل للضغط */
+  form input, form select, form textarea, form button {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  button {
+    border-radius: 25px;
+  }
+
+  /* صندوق الدردشة أصغر ولا يغطّي المحتوى */
+  .chat-box {
+    width: 90%;
+    right: 5%;
+    bottom: 10px;
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  /* أقسام الصفحة مسافة أفضل للقراءة */
+  section {
+    margin: 20px 0;
+  }
+
+  .success-message {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
